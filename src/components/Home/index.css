@@ -1,0 +1,42 @@
+.lcon {
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.con {
+  height: 85vh;
+  padding: 15px;
+  overflow: auto;
+}
+
+.mul {
+  width: 100%;
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  animation: slideInFromRight 2s ease-out forwards;
+  opacity: 0;
+  padding: 0px;
+}
+
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 576px) {
+  .mul {
+    max-width: 100%;
+  }
+}

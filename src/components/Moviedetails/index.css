@@ -1,0 +1,56 @@
+.mdcon {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto';
+  animation: slideInFromRight 2s ease-out forwards;
+  padding: 20px;
+  color: #cecaca;
+}
+
+.mdh {
+  color: #ffffff;
+  font-size: 30px;
+}
+
+.mdf {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.mdp {
+  margin-bottom: 10px;
+}
+
+.mdtitle {
+  color: #0bc2f5;
+  font-size: 25px;
+  align-self: center;
+}
+
+.mdposter {
+  height: 45vh;
+  width: 50%;
+  align-self: center;
+}
+
+.mdratings {
+  align-self: center;
+  color: #edac28;
+}
+
+.currency {
+  color: #ffffff;
+}
+
+.cul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0px;
+}
+
+.cimg {
+  height: 80%;
+  width: 100%;
+}

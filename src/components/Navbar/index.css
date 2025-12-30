@@ -1,0 +1,110 @@
+.navbar {
+  padding: 15px;
+  height: 15vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1c1f;
+  border-bottom: 1px solid #175643;
+}
+
+.wlogo {
+  color: rgb(176, 21, 21);
+  font-size: 40px;
+  font-family: 'Proxima Nova';
+}
+
+.logo {
+  height: 25px;
+}
+
+.search {
+  width: 35%;
+  padding: 8px;
+  background-color: white;
+  outline: none;
+  color: #1a1c1a;
+  font-size: 17px;
+  border: 0px;
+  border-radius: 10px;
+  font-family: 'Roboto';
+  margin-left: 20px;
+}
+
+.links {
+  padding: 0px;
+  display: flex;
+  list-style-type: none;
+  align-items: center;
+}
+
+.link {
+  text-decoration: none;
+}
+
+.rli {
+  margin-right: 15px;
+}
+
+.rbtn {
+  border: 0px;
+  background-color: transparent;
+  color: #f7e3d2;
+  font-family: 'Roboto';
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.searchbtn {
+  background-color: #ecb718;
+  border: 0px solid;
+  border-radius: 10px;
+  padding: 10px 15px 10px 15px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+@media (min-width: 772px) {
+  .searchbtn {
+    background-color: #815d12;
+    border-radius: 10px;
+    padding: 10px 15px 10px 15px;
+    font-size: 20px;
+  }
+  .searchbtn:hover {
+    background-color: #ecb718;
+  }
+}
+
+@media all and (min-width: 768px) and (max-width: 992px) {
+  .search {
+    width: 25%;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 8px;
+  }
+
+  .wlogo {
+    font-size: 25px;
+  }
+
+  .logo {
+    height: 12px;
+  }
+
+  .rbtn {
+    font-size: 10px;
+  }
+
+  .search {
+    font-size: 10px;
+    width: 130px;
+  }
+  .searchbtn {
+    font-size: 15px;
+  }
+}

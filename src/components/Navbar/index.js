@@ -28,7 +28,7 @@ class Navbar extends Component {
         <h1 className="wlogo">movieDB</h1>
         <input
           className="search"
-          type="search"
+          type="text"
           placeholder="Search for movie"
           onChange={this.oc}
           value={text}
@@ -39,23 +39,23 @@ class Navbar extends Component {
         <ul className="links">
           <Link className="link" to="/">
             <li className="rli">
-              <button className="rbtn" type="button">
+              <h1 className="rbtn" type="button">
                 Popular
-              </button>
+              </h1>
             </li>
           </Link>
           <Link className="link" to="/top-rated">
             <li className="rli">
-              <button className="rbtn" type="button">
-                Top-Rated
-              </button>
+              <h1 className="rbtn" type="button">
+                Top Rated
+              </h1>
             </li>
           </Link>
           <Link className="link" to="/upcoming">
             <li className="rli">
-              <button className="rbtn" type="button">
+              <h1 className="rbtn" type="button">
                 Upcoming
-              </button>
+              </h1>
             </li>
           </Link>
         </ul>

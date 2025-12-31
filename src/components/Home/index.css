@@ -23,6 +23,33 @@
   padding: 0px;
 }
 
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  gap: 15px;
+}
+
+.pbtn {
+  background-color: #00bfff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pbtn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.page-num {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
 @keyframes slideInFromRight {
   0% {
     transform: translateX(100px);

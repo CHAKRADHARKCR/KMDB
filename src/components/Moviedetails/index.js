@@ -28,7 +28,7 @@ class Moviedetails extends Component {
   formatresult = mov => ({
     id: mov.id,
     title: mov.title,
-    poster: `https://image.tmdb.org/t/p/w500/${mov.backdrop_path}`,
+    poster: `https://image.tmdb.org/t/p/w500${mov.backdrop_path}`,
     ratings: mov.vote_average,
     overview: mov.overview,
     genres: mov.genres.map(i => i.name).join(', '),
@@ -44,7 +44,7 @@ class Moviedetails extends Component {
     id: cast.cast_id,
     character: cast.character,
     original: cast.original_name,
-    poster: `https://image.tmdb.org/t/p/w500/${cast.profile_path}`,
+    poster: `https://image.tmdb.org/t/p/w500${cast.profile_path}`,
   })
 
   getdetails = async () => {
